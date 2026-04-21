@@ -67,7 +67,7 @@
         sendBtn.addEventListener('click',function() {
             const text = messageInput.value.trim();
             if (text === '') return;
-            fetch('/api/message',{
+            fetch('/.netlify/functions/message',{
                 method: 'POST',
                 headers: {'Content-Type':'application/json'},
                 body: JSON.stringify({username,text})
