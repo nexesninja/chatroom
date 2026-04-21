@@ -1,8 +1,5 @@
 .env
+.npmrc
 node_modules
 .vercel
-.npmrc
-netlify.toml
-
-# Local Netlify folder
 .netlify
